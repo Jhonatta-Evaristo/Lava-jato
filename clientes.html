@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clientes | Sistema Lava Jato</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="navbar container">
+            <div class="brand">
+                <div class="logo">LJ</div>
+                <span>Sistema Lava Jato</span>
+    </header>
+
+    <main class="container">
+
+        <header class="page-header">
+
+            <div class="header-row">
+
+                <button class="btn" onclick="window.location.href='index.html'">
+                    ← Voltar
+                </button>
+
+                <h1 class="page-title">Clientes</h1>
+
+                <div class="toolbar">
+                    <a href="novo-cliente.html" class="btn primary">
+                        ➕ Novo Cliente
+                    </a>
+                </div>
+
+                <div class="search-box">
+                    <span class="search-icon">🔎</span>
+                    <input type="search" id="searchCliente" placeholder="Procurar cliente...">
+                </div>
+
+            </div>
+
+        </header>
+
+        <section class="table-section card">
+
+            <table id="clientesTable">
+                <thead>
+                    <tr>
+                        <th>Nome</th>
+                        <th>Telefone</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                </tbody>
+            </table>
+
+            <p id="emptyMessage" class="empty-state">
+                Nenhum cliente cadastrado.
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="js/storage.js"></script>
+    <script src="js/clientes.js"></script>
+
+</body>
+
+</html>

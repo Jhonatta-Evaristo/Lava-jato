@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendamentos | Sistema Lava Jato</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="navbar container">
+
+            <div class="brand">
+                <div class="logo">LJ</div>
+                <span>Sistema Lava Jato</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <header class="page-header">
+
+            <div class="header-row">
+                <button class="btn" onclick="window.location.href='index.html'">
+                    ← Voltar
+                </button>
+
+                <h1 class="page-title">Agendamentos</h1>
+
+                <div class="toolbar">
+                    <a href="novo-agendamento.html" class="btn primary">
+                        ➕ Novo Agendamento
+                    </a>
+                </div>
+
+                <div class="search-box">
+                    <span class="search-icon">🔎</span>
+                    <input type="search" id="searchAgendamento" placeholder="Procurar agendamento...">
+                </div>
+
+            </div>
+
+
+        </header>
+
+        <section class="table-section card">
+            <table id="agendamentosTable">
+
+                <thead>
+                    <tr>
+                        <th>Cliente</th>
+                        <th>Carro</th>
+                        <th>Tipo</th>
+                        <th>Data</th>
+                        <th>Pagamento</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                </tbody>
+
+            </table>
+
+            <p id="emptyAgendamentoMessage" class="empty-state">
+                Nenhum agendamento cadastrado.
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="js/storage.js"></script>
+    <script src="js/agendamentos.js"></script>
+</body>
+
+</html>
